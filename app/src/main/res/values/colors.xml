@@ -1,0 +1,26 @@
+<resources>
+    <!-- Paleta principal -->
+    <color name="md_theme_primary">#4A90E2</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_secondary">#F5A623</color>
+    <color name="md_theme_onSecondary">#000000</color>
+
+    <color name="md_theme_primaryContainer">#D0E2FF</color>
+    <color name="md_theme_onPrimaryContainer">#001D36</color>
+    <color name="md_theme_secondaryContainer">#FFE5B4</color>
+    <color name="md_theme_onSecondaryContainer">#261900</color>
+
+    <color name="md_theme_surface">#FFFFFF</color>
+    <color name="md_theme_onSurface">#1C1B1F</color>
+
+    <color name="md_theme_error">#B3261E</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#F9DEDC</color>
+    <color name="md_theme_onErrorContainer">#410E0B</color>
+
+    <!-- Paleta alternativa (Child) -->
+    <color name="child_theme_primary">#7ED321</color>
+    <color name="child_theme_onPrimary">#000000</color>
+    <color name="child_theme_secondary">#9013FE</color>
+    <color name="child_theme_onSecondary">#FFFFFF</color>
+</resources>

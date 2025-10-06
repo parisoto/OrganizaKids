@@ -1,0 +1,44 @@
+<resources>
+
+    <!-- Tema padrão do app (claro) -->
+    <style name="Theme.Organizakids" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Paleta base -->
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_onPrimary</item>
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_onSecondary</item>
+
+        <item name="colorPrimaryContainer">@color/md_theme_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_onPrimaryContainer</item>
+        <item name="colorSecondaryContainer">@color/md_theme_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_onSecondaryContainer</item>
+
+        <!-- Em M3 use Surface para “fundo” -->
+        <item name="colorSurface">@color/md_theme_surface</item>
+        <item name="colorOnSurface">@color/md_theme_onSurface</item>
+
+        <item name="colorError">@color/md_theme_error</item>
+        <item name="colorOnError">@color/md_theme_onError</item>
+        <item name="colorErrorContainer">@color/md_theme_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/md_theme_onErrorContainer</item>
+    </style>
+
+    <!-- Tema alternativo p/ telas da criança (opcional) -->
+    <style name="Theme.Organizakids.Child" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/child_theme_primary</item>
+        <item name="colorOnPrimary">@color/child_theme_onPrimary</item>
+        <item name="colorSecondary">@color/child_theme_secondary</item>
+        <item name="colorOnSecondary">@color/child_theme_onSecondary</item>
+    </style>
+    <!-- Deixa qualquer ShapeableImageView totalmente redondo (50% do raio) -->
+    <style name="RoundedFull" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Organizakids" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+</resources>

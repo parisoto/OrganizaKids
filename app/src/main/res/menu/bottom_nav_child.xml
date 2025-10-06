@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/child_tasks"   android:title="Tarefas"  android:icon="@android:drawable/ic_menu_agenda"/>
+    <item android:id="@+id/child_hist"    android:title="Histórico" android:icon="@android:drawable/ic_menu_recent_history"/>
+    <item android:id="@+id/child_store"   android:title="Loja"     android:icon="@android:drawable/ic_menu_manage"/>
+    <item android:id="@+id/child_profile" android:title="Perfil"   android:icon="@android:drawable/ic_menu_myplaces"/>
+</menu>

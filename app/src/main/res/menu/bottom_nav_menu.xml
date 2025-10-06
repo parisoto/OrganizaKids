@@ -1,0 +1,8 @@
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu"       android:title="Menu"    android:icon="@android:drawable/ic_menu_view"/>
+    <item android:id="@+id/perfil"     android:title="Perfil"  android:icon="@android:drawable/ic_menu_myplaces"/>
+    <item android:id="@+id/tarefas"    android:title="Tarefas" android:icon="@android:drawable/ic_menu_agenda"/>
+    <item android:id="@+id/loja"       android:title="Loja"    android:icon="@android:drawable/ic_menu_manage"/>
+    <item android:id="@+id/addtarefas" android:title="Criar"   android:icon="@android:drawable/ic_input_add"/>
+</menu>
